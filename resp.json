@@ -1,111 +1,97 @@
 {
- "id": "r8-siwe5-1798174243",
- "ts": "2026-12-25T04:51:09Z",
- "egress_ip": "128.24.161.38",
+ "id": "r8-c6probe1-1798174468",
+ "ts": "2026-12-25T04:55:40Z",
+ "egress_ip": "3.42.157.29",
  "results": [
   {
-   "name": "ev_dot_api_1",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=488868",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=488868",
-    "meta": "200|0.416689|296|54.155.156.150",
-    "err": "",
-    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: OQAxAGUAMgA3AGMAMQA3ADQAMgBiADAA\",\"requestID\":\"12df193a\"},\"status\":200,\"message\":null}",
-    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:51:06 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
-   },
-   "addr": "0xa4FCd72c3A133464C26bEe299a5d2764c14e3916",
-   "requestID": "12df193a",
-   "variant": "v1",
-   "posts": [
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.400449|22|108.131.236.171",
-     "err": "",
-     "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:07 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "ev_dot"
-    }
-   ]
+   "name": "swagger_api",
+   "method": "GET",
+   "url": "https://api.swapuz.com/swagger/v1/swagger.json",
+   "meta": "200|0.415550|31|54.155.156.150",
+   "err": "",
+   "body": "{\n\"status\":200,\n\"result\":null\n}",
+   "hdr": "HTTP/2 200 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:54:58 GMT\r\ncontent-length: 31\r\ncontent-type: application/json\r\n\r\n"
   },
   {
-   "name": "ev_dot_api_2",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=421737",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=421737",
-    "meta": "403|0.373091|22|52.213.174.143",
-    "err": "",
-    "body": "{\"error\":\"forbidden\"}\n",
-    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:07 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-   },
-   "error": "no originalMessage"
+   "name": "swagger_api_index",
+   "method": "GET",
+   "url": "https://api.swapuz.com/swagger/index.html",
+   "meta": "200|0.356575|31|108.131.236.171",
+   "err": "",
+   "body": "{\n\"status\":200,\n\"result\":null\n}",
+   "hdr": "HTTP/2 200 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:54:58 GMT\r\ncontent-length: 31\r\ncontent-type: application/json\r\n\r\n"
   },
   {
-   "name": "ev_dot_api_3",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=809349",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=809349",
-    "meta": "403|0.384514|22|52.213.174.143",
-    "err": "",
-    "body": "{\"error\":\"forbidden\"}\n",
-    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:08 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-   },
-   "error": "no originalMessage"
+   "name": "swagger_api2",
+   "method": "GET",
+   "url": "https://api.swapuz.com/api/swagger.json",
+   "meta": "200|0.352697|31|108.131.236.171",
+   "err": "",
+   "body": "{\n\"status\":200,\n\"result\":null\n}",
+   "hdr": "HTTP/2 200 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:54:59 GMT\r\ncontent-length: 31\r\ncontent-type: application/json\r\n\r\n"
   },
   {
-   "name": "ev_dot_w2_1",
-   "type": "siwe",
-   "host": "waf-test.v2.swapuz.com",
-   "presync": {
-    "name": "https://waf-test.v2.swapuz.com/api/ClientAuth/GetClientPresync?nc=929045",
-    "method": "GET",
-    "url": "https://waf-test.v2.swapuz.com/api/ClientAuth/GetClientPresync?nc=929045",
-    "meta": "403|0.418005|22|108.131.236.171",
-    "err": "",
-    "body": "{\"error\":\"forbidden\"}\n",
-    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:08 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-   },
-   "error": "no originalMessage"
+   "name": "openapi_api",
+   "method": "GET",
+   "url": "https://api.swapuz.com/openapi.json",
+   "meta": "200|0.360529|31|52.213.174.143",
+   "err": "",
+   "body": "{\n\"status\":200,\n\"result\":null\n}",
+   "hdr": "HTTP/2 200 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:54:59 GMT\r\ncontent-length: 31\r\ncontent-type: application/json\r\n\r\n"
   },
   {
-   "name": "ev_dot_api_browser",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=858084",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=858084",
-    "meta": "403|0.417536|22|52.213.174.143",
-    "err": "",
-    "body": "{\"error\":\"forbidden\"}\n",
-    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:09 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-   },
-   "error": "no originalMessage"
+   "name": "swagger_w2",
+   "method": "GET",
+   "url": "https://waf-test.v2.swapuz.com/swagger/v1/swagger.json",
+   "meta": "200|0.369993|31|108.131.236.171",
+   "err": "",
+   "body": "{\n\"status\":200,\n\"result\":null\n}",
+   "hdr": "HTTP/2 200 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:54:59 GMT\r\ncontent-length: 31\r\ncontent-type: application/json\r\n\r\n"
   },
   {
-   "name": "ev_dot_api_4",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=464616",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=464616",
-    "meta": "403|0.326282|22|108.131.236.171",
-    "err": "",
-    "body": "{\"error\":\"forbidden\"}\n",
-    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:09 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-   },
-   "error": "no originalMessage"
+   "name": "wafgrafana_https",
+   "method": "GET",
+   "url": "https://waf-grafana.v2.swapuz.com/",
+   "meta": "000|10.002981|0|",
+   "err": "curl: (28) Connection timed out after 10002 milliseconds",
+   "body": "",
+   "hdr": ""
+  },
+  {
+   "name": "wafgrafana_http",
+   "method": "GET",
+   "url": "http://waf-grafana.v2.swapuz.com/",
+   "meta": "000|10.002403|0|",
+   "err": "curl: (28) Connection timed out after 10002 milliseconds",
+   "body": "",
+   "hdr": ""
+  },
+  {
+   "name": "observe_https",
+   "method": "GET",
+   "url": "https://observe.swapuz.com/",
+   "meta": "000|10.002337|0|",
+   "err": "curl: (28) Connection timed out after 10002 milliseconds",
+   "body": "",
+   "hdr": ""
+  },
+  {
+   "name": "observe_http",
+   "method": "GET",
+   "url": "http://observe.swapuz.com/",
+   "meta": "000|10.002658|0|",
+   "err": "curl: (28) Connection timed out after 10002 milliseconds",
+   "body": "",
+   "hdr": ""
+  },
+  {
+   "name": "getfee_ctl",
+   "method": "GET",
+   "url": "https://api.swapuz.com/api/Home/v1/GetFee?partnerId=eb314972-1dc1-49ee-8835-9fa349e492ee",
+   "meta": "500|0.374316|0|52.213.174.143",
+   "err": "",
+   "body": "",
+   "hdr": "HTTP/2 500 \r\ndate: Fri, 25 Dec 2026 04:55:40 GMT\r\ncontent-length: 0\r\nserver: nginx\r\naccess-control-allow-origin: https://swapuz.com\r\ncache-control: no-cache,no-store\r\nexpires: -1\r\npragma: no-cache\r\nvary: Origin\r\n\r\n"
   }
  ]
 }
