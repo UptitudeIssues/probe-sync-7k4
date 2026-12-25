@@ -1,0 +1,69 @@
+{
+ "id": "r8-post1-1798173105",
+ "items": [
+  {
+   "name": "catalog_get",
+   "method": "GET",
+   "url": "https://api.swapuz.com/api/pair/catalog?languageCode=en",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   }
+  },
+  {
+   "name": "presync_get",
+   "method": "GET",
+   "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=725888",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   }
+  },
+  {
+   "name": "w3reg_post_empty",
+   "method": "POST",
+   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest",
+    "Content-Type": "application/json"
+   },
+   "body": "{}"
+  },
+  {
+   "name": "login_post_probe",
+   "method": "POST",
+   "url": "https://api.swapuz.com/api/ClientAuth/Login",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest",
+    "Content-Type": "application/json"
+   },
+   "body": "{\"email\":\"probe@example.com\",\"password\":\"x\"}"
+  },
+  {
+   "name": "dep80_301_get",
+   "method": "GET",
+   "url": "http://api.deposit.swapuz.com/",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   }
+  }
+ ]
+}
