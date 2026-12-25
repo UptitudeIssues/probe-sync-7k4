@@ -61,7 +61,10 @@ def siwe(item):
     if item.get("bodies"):
         posts = []
         for b in item["bodies"]:
-            if b.get("raw") is not None:
+            if b.get("uescape"):
+                ue = "".join("\\u%04x" % ord(ch) for ch in om)
+                rawbody = '{"walletAddress":"%s","signature":"%s","message":"%s","requestId":"%s"}' % (addr, hs, ue, rid)
+            elif b.get("raw") is not None:
                 rawbody = sub(b.get("raw"))
             else:
                 rawbody = json.dumps(sub(b.get("body")))
