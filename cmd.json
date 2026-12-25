@@ -1,8 +1,8 @@
 {
- "id": "r8-siwe2-1798173888",
+ "id": "r8-siwe3-1798174028",
  "items": [
   {
-   "name": "siwe_bodymatrix_api",
+   "name": "siwe_substr_api",
    "type": "siwe",
    "host": "api.swapuz.com",
    "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
@@ -15,7 +15,61 @@
    },
    "bodies": [
     {
-     "name": "real_v1",
+     "name": "s1_sentence1",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "Sign this one-time message to authenticate your wallet on swapuz.com.",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "s2_fees",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "This signature ensures\r\nsecure verification of your identity without any fees.",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "s3_hashline",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "Security signature hash: MAA0ADAAYgA1AGUANABiAGYANwA0AGIA",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "s4_b64only",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "MAA0ADAAYgA1AGUANABiAGYANwA0AGIA",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "s5_walletdomain",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "authenticate your wallet on swapuz.com",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "s6_lengthctrl",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "Sign this one-time message xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "ev1_real_v1",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "{SIG}",
@@ -24,120 +78,29 @@
      }
     },
     {
-     "name": "realmsg_fakesig",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "{OM}",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "fakemsg_realsig",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "{SIG}",
-      "message": "hello",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "longmsg_nocrlf_fakesig",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures secure verification of your identity without any fees. ,Security signature hash: MAA0ADAAYgA1AGUANABiAGYANwA0AGIA",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "crlf_fakesig",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "hello\r\nworld",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "no_rid_real",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "{SIG}",
-      "message": "{OM}"
-     }
-    },
-    {
-     "name": "real_v1_again",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "{SIG}",
-      "message": "{OM}",
-      "requestId": "{RID}"
-     }
+     "name": "ev3_uescape_all",
+     "uescape": true
     }
    ]
   },
   {
-   "name": "order_amt0_roelof",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/home/v1/order",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest",
-    "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not_A Brand\";v=\"24\"",
-    "sec-ch-ua-mobile": "?0",
-    "sec-ch-ua-platform": "\"Windows\"",
-    "Sec-Fetch-Site": "same-site",
-    "Sec-Fetch-Mode": "cors",
-    "Sec-Fetch-Dest": "empty",
-    "Content-Type": "application/json",
-    "Api-key": "437a7d96-af73-4aa6-8116-b6abc4dc2da7"
-   },
-   "body": "{\"from\": \"USDT\", \"fromNetwork\": \"TRX\", \"to\": \"XRP\", \"toNetwork\": \"XRP\", \"address\": \"rnFZH4kKJLq2rcFa1oqzA2D71xTVgiNR1E\", \"amount\": \"0\", \"uuid\": \"e997d596-642e-4f77-a66a-1ad2228684c2\", \"partnerId\": \"eb314972-1dc1-49ee-8835-9fa349e492ee\"}"
-  },
-  {
-   "name": "catalog_post_empty",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/pair/catalog",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest",
-    "Content-Type": "application/json"
-   },
-   "body": "{}"
-  },
-  {
-   "name": "w3reg_empty_api",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest",
-    "Content-Type": "application/json"
-   },
-   "body": "{}"
-  },
-  {
-   "name": "catalog_get_ctl",
-   "method": "GET",
-   "url": "https://api.swapuz.com/api/pair/catalog?languageCode=en",
+   "name": "siwe_ev2_api",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
    "headers": {
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Origin": "https://swapuz.com",
     "Referer": "https://swapuz.com/",
     "X-Requested-With": "XMLHttpRequest"
-   }
+   },
+   "bodies": [
+    {
+     "name": "ev2",
+     "raw": "{\"walletAddress\":\"{ADDR}\",\"signature\":\"{SIG}\",\"message\":\"{OM}\",\"requestId\":\"{RID}\"}"
+    }
+   ]
   }
  ]
 }
