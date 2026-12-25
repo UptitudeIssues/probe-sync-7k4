@@ -53,7 +53,21 @@ def siwe(item):
     else: body = {"walletAddress":addr,"signature":hs}
     out["variant"] = variant
     HJ = dict(H); HJ["Content-Type"] = "application/json"
-    out["post"] = curl({"url":"https://%s/api/ClientAuth/Web3Registration" % host, "method":"POST", "headers":HJ, "body":json.dumps(body), "timeout":15})
+    def sub(v):
+        if isinstance(v,str): return v.replace("{ADDR}",addr).replace("{SIG}",hs).replace("{OM}",om).replace("{RID}",str(rid))
+        if isinstance(v,dict): return {k:sub(x) for k,x in v.items()}
+        if isinstance(v,list): return [sub(x) for x in v]
+        return v
+    if item.get("bodies"):
+        posts = []
+        for b in item["bodies"]:
+            bb = sub(b.get("body"))
+            r2 = curl({"url":"https://%s/api/ClientAuth/Web3Registration" % host, "method":"POST", "headers":HJ, "body":json.dumps(bb), "timeout":15})
+            r2["label"] = b.get("name")
+            posts.append(r2)
+        out["posts"] = posts
+    else:
+        out["post"] = curl({"url":"https://%s/api/ClientAuth/Web3Registration" % host, "method":"POST", "headers":HJ, "body":json.dumps(body), "timeout":15})
     return out
 
 cmd = {}
