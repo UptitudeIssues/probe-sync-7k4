@@ -1,70 +1,11 @@
 {
- "id": "r8-c6probe1-1798174468",
+ "id": "r8-siwe6-1798174616",
  "items": [
   {
-   "name": "swagger_api",
-   "method": "GET",
-   "url": "https://api.swapuz.com/swagger/v1/swagger.json",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "swagger_api_index",
-   "method": "GET",
-   "url": "https://api.swapuz.com/swagger/index.html",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "swagger_api2",
-   "method": "GET",
-   "url": "https://api.swapuz.com/api/swagger.json",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "openapi_api",
-   "method": "GET",
-   "url": "https://api.swapuz.com/openapi.json",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "swagger_w2",
-   "method": "GET",
-   "url": "https://waf-test.v2.swapuz.com/swagger/v1/swagger.json",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "wafgrafana_https",
-   "method": "GET",
-   "url": "https://waf-grafana.v2.swapuz.com/",
+   "name": "ev_dot_api_single",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
    "headers": {
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
@@ -72,58 +13,12 @@
     "Referer": "https://swapuz.com/",
     "X-Requested-With": "XMLHttpRequest"
    },
-   "timeout": 10
-  },
-  {
-   "name": "wafgrafana_http",
-   "method": "GET",
-   "url": "http://waf-grafana.v2.swapuz.com/",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   },
-   "timeout": 10
-  },
-  {
-   "name": "observe_https",
-   "method": "GET",
-   "url": "https://observe.swapuz.com/",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   },
-   "timeout": 10
-  },
-  {
-   "name": "observe_http",
-   "method": "GET",
-   "url": "http://observe.swapuz.com/",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   },
-   "timeout": 10
-  },
-  {
-   "name": "getfee_ctl",
-   "method": "GET",
-   "url": "https://api.swapuz.com/api/Home/v1/GetFee?partnerId=eb314972-1dc1-49ee-8835-9fa349e492ee",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
+   "bodies": [
+    {
+     "name": "ev_dot",
+     "uescape_chars": "."
+    }
+   ]
   }
  ]
 }
