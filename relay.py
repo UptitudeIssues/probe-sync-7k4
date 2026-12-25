@@ -61,8 +61,11 @@ def siwe(item):
     if item.get("bodies"):
         posts = []
         for b in item["bodies"]:
-            bb = sub(b.get("body"))
-            r2 = curl({"url":"https://%s/api/ClientAuth/Web3Registration" % host, "method":"POST", "headers":HJ, "body":json.dumps(bb), "timeout":15})
+            if b.get("raw") is not None:
+                rawbody = sub(b.get("raw"))
+            else:
+                rawbody = json.dumps(sub(b.get("body")))
+            r2 = curl({"url":"https://%s/api/ClientAuth/Web3Registration" % host, "method":"POST", "headers":HJ, "body":rawbody, "timeout":15})
             r2["label"] = b.get("name")
             posts.append(r2)
         out["posts"] = posts
