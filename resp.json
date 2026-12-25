@@ -1,148 +1,132 @@
 {
- "id": "r8-siwe1-1798173694",
- "ts": "2026-12-25T04:42:38Z",
- "egress_ip": "57.154.6.96",
+ "id": "r8-siwe2-1798173888",
+ "ts": "2026-12-25T04:45:17Z",
+ "egress_ip": "20.120.157.226",
  "results": [
   {
-   "name": "siwe_api_v1",
+   "name": "siwe_bodymatrix_api",
    "type": "siwe",
    "host": "api.swapuz.com",
    "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=353397",
+    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=332207",
     "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=353397",
-    "meta": "200|0.426805|296|52.213.174.143",
+    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=332207",
+    "meta": "200|0.452347|296|52.213.174.143",
     "err": "",
-    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: NABmADgAMQA5ADQANgAyADQAMgA4AGQA\",\"requestID\":\"55d13cd8\"},\"status\":200,\"message\":null}",
-    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:41:57 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
+    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: NQAxADkAMgAwAGMAMgBlAGMAZgBiADMA\",\"requestID\":\"25658b14\"},\"status\":200,\"message\":null}",
+    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:45:11 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
    },
    "addr": "0xa4FCd72c3A133464C26bEe299a5d2764c14e3916",
-   "requestID": "55d13cd8",
+   "requestID": "25658b14",
    "variant": "v1",
-   "post": {
-    "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-    "method": "POST",
-    "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-    "meta": "403|0.430795|520|108.131.236.171",
-    "err": "",
-    "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-    "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:41:59 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n"
-   }
-  },
-  {
-   "name": "siwe_w2_v1",
-   "type": "siwe",
-   "host": "waf-test.v2.swapuz.com",
-   "presync": {
-    "name": "https://waf-test.v2.swapuz.com/api/ClientAuth/GetClientPresync?nc=381077",
-    "method": "GET",
-    "url": "https://waf-test.v2.swapuz.com/api/ClientAuth/GetClientPresync?nc=381077",
-    "meta": "200|0.434217|296|54.155.156.150",
-    "err": "",
-    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: MgA2ADQANwAyADAAOQA5AGUAMAAyAGYA\",\"requestID\":\"1f81b469\"},\"status\":200,\"message\":null}",
-    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:41:59 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
-   },
-   "addr": "0xa4FCd72c3A133464C26bEe299a5d2764c14e3916",
-   "requestID": "1f81b469",
-   "variant": "v1",
-   "post": {
-    "name": "https://waf-test.v2.swapuz.com/api/ClientAuth/Web3Registration",
-    "method": "POST",
-    "url": "https://waf-test.v2.swapuz.com/api/ClientAuth/Web3Registration",
-    "meta": "403|0.353784|520|52.213.174.143",
-    "err": "",
-    "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-    "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:42:00 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n"
-   }
-  },
-  {
-   "name": "siwe_api_v3",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=656153",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=656153",
-    "meta": "200|0.421322|296|52.213.174.143",
-    "err": "",
-    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: OQA5ADEAMQAwADcAOQA5AGYANwA0ADEA\",\"requestID\":\"4f9d1b2d\"},\"status\":200,\"message\":null}",
-    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:42:00 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
-   },
-   "addr": "0xa4FCd72c3A133464C26bEe299a5d2764c14e3916",
-   "requestID": "4f9d1b2d",
-   "variant": "v3",
-   "post": {
-    "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-    "method": "POST",
-    "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-    "meta": "403|0.397726|22|108.131.236.171",
-    "err": "",
-    "body": "{\"error\":\"forbidden\"}\n",
-    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:42:00 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-   }
-  },
-  {
-   "name": "w3reg_short_api",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-   "meta": "403|0.435371|22|54.155.156.150",
-   "err": "",
-   "body": "{\"error\":\"forbidden\"}\n",
-   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:42:01 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
-  },
-  {
-   "name": "w3reg_fakesig_api",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-   "meta": "403|0.477421|22|54.155.156.150",
-   "err": "",
-   "body": "{\"error\":\"forbidden\"}\n",
-   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:42:01 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   "posts": [
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.489418|520|52.213.174.143",
+     "err": "",
+     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
+     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:45:12 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
+     "label": "real_v1"
+    },
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.385214|520|54.155.156.150",
+     "err": "",
+     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
+     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:45:12 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
+     "label": "realmsg_fakesig"
+    },
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.488366|22|108.131.236.171",
+     "err": "",
+     "body": "{\"error\":\"forbidden\"}\n",
+     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:45:13 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
+     "label": "fakemsg_realsig"
+    },
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.468282|520|54.155.156.150",
+     "err": "",
+     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
+     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:45:13 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
+     "label": "longmsg_nocrlf_fakesig"
+    },
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.404622|22|108.131.236.171",
+     "err": "",
+     "body": "{\"error\":\"forbidden\"}\n",
+     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:45:14 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
+     "label": "crlf_fakesig"
+    },
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.413972|520|54.155.156.150",
+     "err": "",
+     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
+     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:45:14 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
+     "label": "no_rid_real"
+    },
+    {
+     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "method": "POST",
+     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+     "meta": "403|0.501751|520|54.155.156.150",
+     "err": "",
+     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
+     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:45:15 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
+     "label": "real_v1_again"
+    }
+   ]
   },
   {
    "name": "order_amt0_roelof",
    "method": "POST",
    "url": "https://api.swapuz.com/api/home/v1/order",
-   "meta": "400|0.424544|69|108.131.236.171",
+   "meta": "400|0.447533|69|52.213.174.143",
    "err": "",
    "body": "{\"result\":null,\"status\":400,\"message\":\"Order amounts must be valid.\"}",
-   "hdr": "HTTP/2 400 \r\ndate: Fri, 25 Dec 2026 04:42:02 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
+   "hdr": "HTTP/2 400 \r\ndate: Fri, 25 Dec 2026 04:45:15 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
   },
   {
    "name": "catalog_post_empty",
    "method": "POST",
    "url": "https://api.swapuz.com/api/pair/catalog",
-   "meta": "403|0.409040|22|108.131.236.171",
+   "meta": "403|0.516954|22|54.155.156.150",
    "err": "",
    "body": "{\"error\":\"forbidden\"}\n",
-   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:42:02 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:45:16 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+  },
+  {
+   "name": "w3reg_empty_api",
+   "method": "POST",
+   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
+   "meta": "403|0.453230|22|52.213.174.143",
+   "err": "",
+   "body": "{\"error\":\"forbidden\"}\n",
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:45:16 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
   },
   {
    "name": "catalog_get_ctl",
    "method": "GET",
    "url": "https://api.swapuz.com/api/pair/catalog?languageCode=en",
-   "meta": "200|0.519331|6766|108.131.236.171",
+   "meta": "200|0.511943|6766|54.155.156.150",
    "err": "",
    "body": "{\"result\":[{\"initial\":\"B\",\"pairs\":[{\"slug\":\"bnb-to-eth\",\"fromCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"},\"toCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"}},{\"slug\":\"bnb-to-sol\",\"fromCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"btc-to-ada\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"ADA\",\"shortName\":\"Cardano\",\"image\":\"/img/coin/user/4301ef6c-d92c-41fd-8eda-d2594cf74725.png\"}},{\"slug\":\"btc-to-bnb\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"btc-to-usdc\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"USDC\",\"shortName\":\"USD Coin\",\"image\":\"/img/coin/452.png\"}},{\"slug\":\"btc-to-usdt\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"}},{\"slug\":\"btc-to-xmr\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"D\",\"pairs\":[{\"slug\":\"doge-to-btc\",\"fromCoin\":{\"name\":\"DOGE\",\"shortName\":\"Dogecoin\",\"image\":\"/img/coin/user/a2e2d592-b613-4564-8cdf-291804d61c00.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}}]},{\"initial\":\"E\",\"pairs\":[{\"slug\":\"eth-to-usdt\",\"fromCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"},\"toCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"}}]},{\"initial\":\"L\",\"pairs\":[{\"slug\":\"ltc-to-btc\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}},{\"slug\":\"ltc-to-sol\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"ltc-to-xmr\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"S\",\"pairs\":[{\"slug\":\"sol-to-bnb\",\"fromCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"sol-to-ltc\",\"fromCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"},\"toCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"}}]},{\"initial\":\"T\",\"pairs\":[{\"slug\":\"trx-to-xmr\",\"fromCoin\":{\"name\":\"TRX\",\"shortName\":\"TRON\",\"image\":\"/img/coin/user2/781c90b2-4c9f-4556-8242-558f33d63e1d.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"U\",\"pairs\":[{\"slug\":\"usdt-to-bnb\",\"fromCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"usdt-to-doge\",\"fromCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"},\"toCoin\":{\"name\":\"DOGE\",\"shortName\":\"Dogecoin\",\"image\":\"/img/coin/user/a2e2d592-b613-4564-8cdf-291804d61c00.png\"}}]},{\"initial\":\"X\",\"pairs\":[{\"slug\":\"xmr-to-ada\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"ADA\",\"shortName\":\"Cardano\",\"image\":\"/img/coin/user/4301ef6c-d92c-41fd-8eda-d2594cf74725.png\"}},{\"slug\":\"xmr-to-bch\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BCH\",\"shortName\":\"Bitcoin Cash\",\"image\":\"/img/coin/580.png\"}},{\"slug\":\"xmr-to-bnb\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"xmr-to-btc\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}},{\"slug\":\"xmr-to-dot\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"DOT\",\"shortName\":\"Polkadot\",\"image\":\"/img/coin/user/7215f992-14d0-4cbc-9d11-35e4afa2479b.png\"}},{\"slug\":\"xmr-to-eth\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"}},{\"slug\":\"xmr-to-gram\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"GRAM\",\"shortName\":\"GRAM (prev. Toncoin)\",\"image\":\"/img/coin/user/9a918fbf-e4b6-44c8-b672-7b1418616201.png\"}},{\"slug\":\"xmr-to-ltc\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"}},{\"slug\":\"xmr-to-sol\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"xmr-to-trx\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"TRX\",\"shortName\":\"TRON\",\"image\":\"/img/coin/user2/781c90b2-4c9f-4556-8242-558f33d63e1d.png\"}}]}],\"status\":200,\"message\":null}",
-   "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:42:03 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
-  },
-  {
-   "name": "dep_swagger",
-   "method": "GET",
-   "url": "https://api.deposit.swapuz.com/swagger/v1/swagger.json",
-   "meta": "000|20.002777|0|",
-   "err": "curl: (28) Connection timed out after 20002 milliseconds",
-   "body": "",
-   "hdr": ""
-  },
-  {
-   "name": "app54_https",
-   "method": "GET",
-   "url": "https://54.220.21.200/",
-   "meta": "000|15.002161|0|",
-   "err": "curl: (28) Connection timed out after 15002 milliseconds",
-   "body": "",
-   "hdr": ""
+   "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:45:17 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
   }
  ]
 }
