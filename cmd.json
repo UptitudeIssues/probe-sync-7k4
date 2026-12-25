@@ -1,75 +1,82 @@
 {
- "id": "r8-siwe1-1798173694",
+ "id": "r8-siwe2-1798173888",
  "items": [
   {
-   "name": "siwe_api_v1",
+   "name": "siwe_bodymatrix_api",
    "type": "siwe",
    "host": "api.swapuz.com",
    "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
-   "variant": "v1",
    "headers": {
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
     "Origin": "https://swapuz.com",
     "Referer": "https://swapuz.com/",
     "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "siwe_w2_v1",
-   "type": "siwe",
-   "host": "waf-test.v2.swapuz.com",
-   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
-   "variant": "v1",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "siwe_api_v3",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
-   "variant": "v3",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "w3reg_short_api",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest",
-    "Content-Type": "application/json"
    },
-   "body": "{\"walletAddress\": \"0xa4FCd72c3A133464C26bEe299a5d2764c14e3916\"}"
-  },
-  {
-   "name": "w3reg_fakesig_api",
-   "method": "POST",
-   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest",
-    "Content-Type": "application/json"
-   },
-   "body": "{\"walletAddress\": \"0xa4FCd72c3A133464C26bEe299a5d2764c14e3916\", \"signature\": \"0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab\", \"message\": \"hello\", \"requestId\": \"deadbeef\"}"
+   "bodies": [
+    {
+     "name": "real_v1",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "{SIG}",
+      "message": "{OM}",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "realmsg_fakesig",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "{OM}",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "fakemsg_realsig",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "{SIG}",
+      "message": "hello",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "longmsg_nocrlf_fakesig",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures secure verification of your identity without any fees. ,Security signature hash: MAA0ADAAYgA1AGUANABiAGYANwA0AGIA",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "crlf_fakesig",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "message": "hello\r\nworld",
+      "requestId": "{RID}"
+     }
+    },
+    {
+     "name": "no_rid_real",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "{SIG}",
+      "message": "{OM}"
+     }
+    },
+    {
+     "name": "real_v1_again",
+     "body": {
+      "walletAddress": "{ADDR}",
+      "signature": "{SIG}",
+      "message": "{OM}",
+      "requestId": "{RID}"
+     }
+    }
+   ]
   },
   {
    "name": "order_amt0_roelof",
@@ -90,12 +97,26 @@
     "Content-Type": "application/json",
     "Api-key": "437a7d96-af73-4aa6-8116-b6abc4dc2da7"
    },
-   "body": "{\"from\": \"USDT\", \"fromNetwork\": \"TRX\", \"to\": \"XRP\", \"toNetwork\": \"XRP\", \"address\": \"rnFZH4kKJLq2rcFa1oqzA2D71xTVgiNR1E\", \"amount\": \"0\", \"uuid\": \"6e191f6b-7087-4402-af29-cc02c189e6e0\", \"partnerId\": \"eb314972-1dc1-49ee-8835-9fa349e492ee\"}"
+   "body": "{\"from\": \"USDT\", \"fromNetwork\": \"TRX\", \"to\": \"XRP\", \"toNetwork\": \"XRP\", \"address\": \"rnFZH4kKJLq2rcFa1oqzA2D71xTVgiNR1E\", \"amount\": \"0\", \"uuid\": \"e997d596-642e-4f77-a66a-1ad2228684c2\", \"partnerId\": \"eb314972-1dc1-49ee-8835-9fa349e492ee\"}"
   },
   {
    "name": "catalog_post_empty",
    "method": "POST",
    "url": "https://api.swapuz.com/api/pair/catalog",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest",
+    "Content-Type": "application/json"
+   },
+   "body": "{}"
+  },
+  {
+   "name": "w3reg_empty_api",
+   "method": "POST",
+   "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
    "headers": {
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
@@ -117,31 +138,6 @@
     "Referer": "https://swapuz.com/",
     "X-Requested-With": "XMLHttpRequest"
    }
-  },
-  {
-   "name": "dep_swagger",
-   "method": "GET",
-   "url": "https://api.deposit.swapuz.com/swagger/v1/swagger.json",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   }
-  },
-  {
-   "name": "app54_https",
-   "method": "GET",
-   "url": "https://54.220.21.200/",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   },
-   "timeout": 15
   }
  ]
 }
