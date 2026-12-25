@@ -1,52 +1,79 @@
 {
- "id": "r8-post1-1798173105",
- "ts": "2026-12-25T04:32:01Z",
- "egress_ip": "20.169.113.177",
+ "id": "r8-post2-1798173215",
+ "ts": "2026-12-25T04:33:55Z",
+ "egress_ip": "20.171.195.244",
  "results": [
   {
-   "name": "catalog_get",
+   "name": "getprofile_api",
    "method": "GET",
-   "url": "https://api.swapuz.com/api/pair/catalog?languageCode=en",
-   "meta": "200|0.441058|6766|52.213.174.143",
+   "url": "https://api.swapuz.com/api/ClientAuth/GetProfile",
+   "meta": "401|0.431727|0|52.213.174.143",
    "err": "",
-   "body": "{\"result\":[{\"initial\":\"B\",\"pairs\":[{\"slug\":\"bnb-to-eth\",\"fromCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"},\"toCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"}},{\"slug\":\"bnb-to-sol\",\"fromCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"btc-to-ada\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"ADA\",\"shortName\":\"Cardano\",\"image\":\"/img/coin/user/4301ef6c-d92c-41fd-8eda-d2594cf74725.png\"}},{\"slug\":\"btc-to-bnb\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"btc-to-usdc\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"USDC\",\"shortName\":\"USD Coin\",\"image\":\"/img/coin/452.png\"}},{\"slug\":\"btc-to-usdt\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"}},{\"slug\":\"btc-to-xmr\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"D\",\"pairs\":[{\"slug\":\"doge-to-btc\",\"fromCoin\":{\"name\":\"DOGE\",\"shortName\":\"Dogecoin\",\"image\":\"/img/coin/user/a2e2d592-b613-4564-8cdf-291804d61c00.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}}]},{\"initial\":\"E\",\"pairs\":[{\"slug\":\"eth-to-usdt\",\"fromCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"},\"toCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"}}]},{\"initial\":\"L\",\"pairs\":[{\"slug\":\"ltc-to-btc\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}},{\"slug\":\"ltc-to-sol\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"ltc-to-xmr\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"S\",\"pairs\":[{\"slug\":\"sol-to-bnb\",\"fromCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"sol-to-ltc\",\"fromCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"},\"toCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"}}]},{\"initial\":\"T\",\"pairs\":[{\"slug\":\"trx-to-xmr\",\"fromCoin\":{\"name\":\"TRX\",\"shortName\":\"TRON\",\"image\":\"/img/coin/user2/781c90b2-4c9f-4556-8242-558f33d63e1d.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"U\",\"pairs\":[{\"slug\":\"usdt-to-bnb\",\"fromCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"usdt-to-doge\",\"fromCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"},\"toCoin\":{\"name\":\"DOGE\",\"shortName\":\"Dogecoin\",\"image\":\"/img/coin/user/a2e2d592-b613-4564-8cdf-291804d61c00.png\"}}]},{\"initial\":\"X\",\"pairs\":[{\"slug\":\"xmr-to-ada\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"ADA\",\"shortName\":\"Cardano\",\"image\":\"/img/coin/user/4301ef6c-d92c-41fd-8eda-d2594cf74725.png\"}},{\"slug\":\"xmr-to-bch\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BCH\",\"shortName\":\"Bitcoin Cash\",\"image\":\"/img/coin/580.png\"}},{\"slug\":\"xmr-to-bnb\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"xmr-to-btc\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}},{\"slug\":\"xmr-to-dot\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"DOT\",\"shortName\":\"Polkadot\",\"image\":\"/img/coin/user/7215f992-14d0-4cbc-9d11-35e4afa2479b.png\"}},{\"slug\":\"xmr-to-eth\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"}},{\"slug\":\"xmr-to-gram\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"GRAM\",\"shortName\":\"GRAM (prev. Toncoin)\",\"image\":\"/img/coin/user/9a918fbf-e4b6-44c8-b672-7b1418616201.png\"}},{\"slug\":\"xmr-to-ltc\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"}},{\"slug\":\"xmr-to-sol\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"xmr-to-trx\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"TRX\",\"shortName\":\"TRON\",\"image\":\"/img/coin/user2/781c90b2-4c9f-4556-8242-558f33d63e1d.png\"}}]}],\"status\":200,\"message\":null}",
-   "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:31:59 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
+   "body": "",
+   "hdr": "HTTP/2 401 \r\ndate: Fri, 25 Dec 2026 04:33:52 GMT\r\ncontent-length: 0\r\nserver: nginx\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\nwww-authenticate: Bearer\r\n\r\n"
   },
   {
-   "name": "presync_get",
-   "method": "GET",
-   "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=725888",
-   "meta": "200|0.407095|296|108.131.236.171",
+   "name": "order0_post_api",
+   "method": "POST",
+   "url": "https://api.swapuz.com/api/home/v1/order",
+   "meta": "403|0.441279|22|108.131.236.171",
    "err": "",
-   "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: ZABiADAANQA3ADYAYwBlADcAYwAzAGIA\",\"requestID\":\"c280737a\"},\"status\":200,\"message\":null}",
-   "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:32:00 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
+   "body": "{\"error\":\"forbidden\"}\n",
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:33:53 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
   },
   {
-   "name": "w3reg_post_empty",
+   "name": "order0_post_w2",
+   "method": "POST",
+   "url": "https://waf-test.v2.swapuz.com/api/home/v1/order",
+   "meta": "403|0.413623|22|54.155.156.150",
+   "err": "",
+   "body": "{\"error\":\"forbidden\"}\n",
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:33:53 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+  },
+  {
+   "name": "w3reg_apikey_post_api",
    "method": "POST",
    "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-   "meta": "403|0.389572|22|54.155.156.150",
+   "meta": "403|0.400575|22|108.131.236.171",
    "err": "",
    "body": "{\"error\":\"forbidden\"}\n",
-   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:32:00 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:33:54 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
   },
   {
-   "name": "login_post_probe",
+   "name": "w3reg_noapi_post_w2",
    "method": "POST",
-   "url": "https://api.swapuz.com/api/ClientAuth/Login",
-   "meta": "403|0.385761|22|108.131.236.171",
+   "url": "https://waf-test.v2.swapuz.com/api/ClientAuth/Web3Registration",
+   "meta": "403|0.354689|22|108.131.236.171",
    "err": "",
    "body": "{\"error\":\"forbidden\"}\n",
-   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:32:01 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:33:54 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
   },
   {
-   "name": "dep80_301_get",
-   "method": "GET",
-   "url": "http://api.deposit.swapuz.com/",
-   "meta": "301|0.367920|178|37.27.66.249",
+   "name": "catalog_post_api",
+   "method": "POST",
+   "url": "https://api.swapuz.com/api/pair/catalog",
+   "meta": "403|0.413974|22|108.131.236.171",
    "err": "",
-   "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-   "hdr": "HTTP/1.1 301 Moved Permanently\r\nServer: nginx/1.24.0 (Ubuntu)\r\nDate: Fri, 25 Dec 2026 04:32:01 GMT\r\nContent-Type: text/html\r\nContent-Length: 178\r\nConnection: keep-alive\r\nLocation: https://api.deposit.swapuz.com/\r\n\r\n"
+   "body": "{\"error\":\"forbidden\"}\n",
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:33:54 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+  },
+  {
+   "name": "login_post_w2",
+   "method": "POST",
+   "url": "https://waf-test.v2.swapuz.com/api/ClientAuth/Login",
+   "meta": "403|0.358919|22|54.155.156.150",
+   "err": "",
+   "body": "{\"error\":\"forbidden\"}\n",
+   "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:33:55 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+  },
+  {
+   "name": "catalog_get_after",
+   "method": "GET",
+   "url": "https://api.swapuz.com/api/pair/catalog?languageCode=en",
+   "meta": "200|0.436070|6766|108.131.236.171",
+   "err": "",
+   "body": "{\"result\":[{\"initial\":\"B\",\"pairs\":[{\"slug\":\"bnb-to-eth\",\"fromCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"},\"toCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"}},{\"slug\":\"bnb-to-sol\",\"fromCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"btc-to-ada\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"ADA\",\"shortName\":\"Cardano\",\"image\":\"/img/coin/user/4301ef6c-d92c-41fd-8eda-d2594cf74725.png\"}},{\"slug\":\"btc-to-bnb\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"btc-to-usdc\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"USDC\",\"shortName\":\"USD Coin\",\"image\":\"/img/coin/452.png\"}},{\"slug\":\"btc-to-usdt\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"}},{\"slug\":\"btc-to-xmr\",\"fromCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"D\",\"pairs\":[{\"slug\":\"doge-to-btc\",\"fromCoin\":{\"name\":\"DOGE\",\"shortName\":\"Dogecoin\",\"image\":\"/img/coin/user/a2e2d592-b613-4564-8cdf-291804d61c00.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}}]},{\"initial\":\"E\",\"pairs\":[{\"slug\":\"eth-to-usdt\",\"fromCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"},\"toCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"}}]},{\"initial\":\"L\",\"pairs\":[{\"slug\":\"ltc-to-btc\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}},{\"slug\":\"ltc-to-sol\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"ltc-to-xmr\",\"fromCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"S\",\"pairs\":[{\"slug\":\"sol-to-bnb\",\"fromCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"sol-to-ltc\",\"fromCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"},\"toCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"}}]},{\"initial\":\"T\",\"pairs\":[{\"slug\":\"trx-to-xmr\",\"fromCoin\":{\"name\":\"TRX\",\"shortName\":\"TRON\",\"image\":\"/img/coin/user2/781c90b2-4c9f-4556-8242-558f33d63e1d.png\"},\"toCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"}}]},{\"initial\":\"U\",\"pairs\":[{\"slug\":\"usdt-to-bnb\",\"fromCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"usdt-to-doge\",\"fromCoin\":{\"name\":\"USDT\",\"shortName\":\"Tether\",\"image\":\"/img/coin/487.png\"},\"toCoin\":{\"name\":\"DOGE\",\"shortName\":\"Dogecoin\",\"image\":\"/img/coin/user/a2e2d592-b613-4564-8cdf-291804d61c00.png\"}}]},{\"initial\":\"X\",\"pairs\":[{\"slug\":\"xmr-to-ada\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"ADA\",\"shortName\":\"Cardano\",\"image\":\"/img/coin/user/4301ef6c-d92c-41fd-8eda-d2594cf74725.png\"}},{\"slug\":\"xmr-to-bch\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BCH\",\"shortName\":\"Bitcoin Cash\",\"image\":\"/img/coin/580.png\"}},{\"slug\":\"xmr-to-bnb\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BNB\",\"shortName\":\"Binance Coin\",\"image\":\"/img/coin/user/3ac5be9e-8031-4211-b5c8-8e11406c6c5e.png\"}},{\"slug\":\"xmr-to-btc\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"BTC\",\"shortName\":\"Bitcoin\",\"image\":\"/img/coin/user/22fe07ba-1188-44d1-92c6-00994cfc92e2.png\"}},{\"slug\":\"xmr-to-dot\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"DOT\",\"shortName\":\"Polkadot\",\"image\":\"/img/coin/user/7215f992-14d0-4cbc-9d11-35e4afa2479b.png\"}},{\"slug\":\"xmr-to-eth\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"ETH\",\"shortName\":\"Ethereum\",\"image\":\"/img/coin/user/1d5d6d6f-15d2-43f7-b78f-e22afe390b1e.png\"}},{\"slug\":\"xmr-to-gram\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"GRAM\",\"shortName\":\"GRAM (prev. Toncoin)\",\"image\":\"/img/coin/user/9a918fbf-e4b6-44c8-b672-7b1418616201.png\"}},{\"slug\":\"xmr-to-ltc\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"LTC\",\"shortName\":\"Litecoin\",\"image\":\"/img/coin/user/9cea0982-3162-4a04-acc9-89f66314f0a4.png\"}},{\"slug\":\"xmr-to-sol\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"SOL\",\"shortName\":\"Solana\",\"image\":\"/img/coin/user/c7600878-ffc1-48f9-bc8c-f9011e81a195.png\"}},{\"slug\":\"xmr-to-trx\",\"fromCoin\":{\"name\":\"XMR\",\"shortName\":\"Monero\",\"image\":\"/img/coin/user/67b1d2c4-0adf-4493-87ad-1c90da2f2427.png\"},\"toCoin\":{\"name\":\"TRX\",\"shortName\":\"TRON\",\"image\":\"/img/coin/user2/781c90b2-4c9f-4556-8242-558f33d63e1d.png\"}}]}],\"status\":200,\"message\":null}",
+   "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:33:55 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
   }
  ]
 }
