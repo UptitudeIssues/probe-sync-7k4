@@ -1,8 +1,8 @@
 {
- "id": "r8-siwe3-1798174028",
+ "id": "r8-siwe4-1798174113",
  "items": [
   {
-   "name": "siwe_substr_api",
+   "name": "siwe_substr2_api",
    "type": "siwe",
    "host": "api.swapuz.com",
    "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
@@ -15,56 +15,56 @@
    },
    "bodies": [
     {
-     "name": "s1_sentence1",
+     "name": "t1_swapuzdotcom",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "Sign this one-time message to authenticate your wallet on swapuz.com.",
+      "message": "swapuz.com",
       "requestId": "{RID}"
      }
     },
     {
-     "name": "s2_fees",
+     "name": "t2_swapuz",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "This signature ensures\r\nsecure verification of your identity without any fees.",
+      "message": "swapuz",
       "requestId": "{RID}"
      }
     },
     {
-     "name": "s3_hashline",
+     "name": "t3_wallet_on",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "Security signature hash: MAA0ADAAYgA1AGUANABiAGYANwA0AGIA",
+      "message": "wallet on swapuz.com",
       "requestId": "{RID}"
      }
     },
     {
-     "name": "s4_b64only",
+     "name": "t4_auth_wallet",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "MAA0ADAAYgA1AGUANABiAGYANwA0AGIA",
+      "message": "authenticate your wallet",
       "requestId": "{RID}"
      }
     },
     {
-     "name": "s5_walletdomain",
+     "name": "t5_on_swapuz",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "authenticate your wallet on swapuz.com",
+      "message": "on swapuz.com",
       "requestId": "{RID}"
      }
     },
     {
-     "name": "s6_lengthctrl",
+     "name": "t6_dotcom",
      "body": {
       "walletAddress": "{ADDR}",
       "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "Sign this one-time message xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "message": ".com",
       "requestId": "{RID}"
      }
     },
@@ -78,27 +78,12 @@
      }
     },
     {
-     "name": "ev3_uescape_all",
-     "uescape": true
-    }
-   ]
-  },
-  {
-   "name": "siwe_ev2_api",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
-   "headers": {
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://swapuz.com",
-    "Referer": "https://swapuz.com/",
-    "X-Requested-With": "XMLHttpRequest"
-   },
-   "bodies": [
+     "name": "ev_dot_uesc",
+     "uescape_chars": "."
+    },
     {
-     "name": "ev2",
-     "raw": "{\"walletAddress\":\"{ADDR}\",\"signature\":\"{SIG}\",\"message\":\"{OM}\",\"requestId\":\"{RID}\"}"
+     "name": "ev_z_uesc",
+     "uescape_chars": "z"
     }
    ]
   }
