@@ -1,0 +1,24 @@
+name: probe
+on:
+  push:
+    paths:
+      - 'targets.txt'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          python3 probe.py > results.txt 2>&1 || true
+          git config user.email "probe@users.noreply.github.com"
+          git config user.name "probe"
+          git add -f results.txt
+          git commit -q -m "results $(date -u +%FT%TZ)" || true
+          git push -q origin HEAD:main || true
