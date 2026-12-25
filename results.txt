@@ -1,0 +1,110 @@
+[
+ {
+  "name": "egress_ip",
+  "url": "https://api.ipify.org",
+  "meta": "200|0.088979|13|104.26.13.205|",
+  "err": "",
+  "secs": 0.11,
+  "body": "13.83.166.249",
+  "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:15:30 GMT\r\ncontent-type: text/plain\r\ncontent-length: 13\r\nserver: cloudflare\r\nvary: Origin\r\ncf-cache-status: DYNAMIC\r\ncf-ray: a6f50668ee027396-SJC\r\n\r\n"
+ },
+ {
+  "name": "ctl_k8s_healthz",
+  "url": "https://2450ba8271f1b76503f30a35b6e70fbc.gr7.eu-west-1.eks.amazonaws.com/healthz",
+  "meta": "200|0.423718|2|54.73.227.168|",
+  "err": "",
+  "secs": 0.43,
+  "body": "ok",
+  "hdr": "HTTP/2 200 \r\naudit-id: bdfc102f-0ca5-4718-9fda-8b285f145ce2\r\ncache-control: no-cache, private\r\ncontent-type: text/plain; charset=utf-8\r\nx-content-type-options: nosniff\r\nx-kubernetes-pf-flowschema-uid: 52cb783b-4b85-4b37-896d-b28ee26f2791\r\nx-kubernetes-pf-prioritylevel-uid: 5ac02438-26da-4fb4-b16d-91efe1793341\r\ncontent-length: 2\r\ndate: Fri, 25 Dec 2026 04:15:31 GMT\r\n\r\n"
+ },
+ {
+  "name": "ctl_api_swapuz",
+  "url": "https://api.swapuz.com/",
+  "meta": "200|0.446118|31|54.78.12.187|",
+  "err": "",
+  "secs": 0.45,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": "HTTP/2 200 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:15:31 GMT\r\ncontent-length: 31\r\ncontent-type: application/json\r\n\r\n"
+ },
+ {
+  "name": "dep_swagger",
+  "url": "https://api.deposit.swapuz.com/swagger/v1/swagger.json",
+  "meta": "000|20.002456|0||Connection timed out after 20002 milliseconds",
+  "err": "curl: (28) Connection timed out after 20002 milliseconds",
+  "secs": 20.01,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": ""
+ },
+ {
+  "name": "dep_root",
+  "url": "https://api.deposit.swapuz.com/",
+  "meta": "000|20.002832|0||Connection timed out after 20002 milliseconds",
+  "err": "curl: (28) Connection timed out after 20002 milliseconds",
+  "secs": 20.01,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": ""
+ },
+ {
+  "name": "dep_health",
+  "url": "https://api.deposit.swapuz.com/health",
+  "meta": "000|20.002484|0||Connection timed out after 20002 milliseconds",
+  "err": "curl: (28) Connection timed out after 20002 milliseconds",
+  "secs": 20.01,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": ""
+ },
+ {
+  "name": "mirror_root",
+  "url": "https://api.mirror.swapuz.com/",
+  "meta": "000|20.001680|0||Connection timed out after 20001 milliseconds",
+  "err": "curl: (28) Connection timed out after 20001 milliseconds",
+  "secs": 20.01,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": ""
+ },
+ {
+  "name": "thorchain_root",
+  "url": "https://api.thorchain.swapuz.com/",
+  "meta": "000|20.002197|0||Connection timed out after 20002 milliseconds",
+  "err": "curl: (28) Connection timed out after 20002 milliseconds",
+  "secs": 20.01,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": ""
+ },
+ {
+  "name": "xmrs_root",
+  "url": "https://api.xmrs.deposit.swapuz.com/",
+  "meta": "000|20.001956|0||Connection timed out after 20001 milliseconds",
+  "err": "curl: (28) Connection timed out after 20001 milliseconds",
+  "secs": 20.01,
+  "body": "{\n\"status\":200,\n\"result\":null\n}",
+  "hdr": ""
+ },
+ {
+  "name": "dep_80_host",
+  "url": "http://api.deposit.swapuz.com/",
+  "meta": "301|0.343514|178|37.27.66.249|",
+  "err": "",
+  "secs": 0.35,
+  "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+  "hdr": "HTTP/1.1 301 Moved Permanently\r\nServer: nginx/1.24.0 (Ubuntu)\r\nDate: Fri, 25 Dec 2026 04:17:31 GMT\r\nContent-Type: text/html\r\nContent-Length: 178\r\nConnection: keep-alive\r\nLocation: https://api.deposit.swapuz.com/\r\n\r\n"
+ },
+ {
+  "name": "app54_https",
+  "url": "https://54.220.21.200/",
+  "meta": "000|20.002380|0||Connection timed out after 20002 milliseconds",
+  "err": "curl: (28) Connection timed out after 20002 milliseconds",
+  "secs": 20.01,
+  "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+  "hdr": ""
+ },
+ {
+  "name": "app54_host",
+  "url": "https://api.swapuz.com/",
+  "meta": "000|20.002434|0||Connection timed out after 20002 milliseconds",
+  "err": "curl: (28) Connection timed out after 20002 milliseconds",
+  "secs": 20.01,
+  "body": "<html>\r\n<head><title>301 Moved Permanently</title></head>\r\n<body>\r\n<center><h1>301 Moved Permanently</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
+  "hdr": ""
+ }
+]
