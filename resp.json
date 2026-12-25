@@ -1,36 +1,88 @@
 {
- "id": "r8-siwe6-1798174616",
- "ts": "2026-12-25T04:57:22Z",
- "egress_ip": "68.220.61.2",
+ "id": "r8-c6probe2-1798174871",
+ "ts": "2026-12-25T05:01:35Z",
+ "egress_ip": "172.202.111.100",
  "results": [
   {
-   "name": "ev_dot_api_single",
-   "type": "siwe",
-   "host": "api.swapuz.com",
-   "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=411753",
-    "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=411753",
-    "meta": "200|0.449816|296|52.213.174.143",
-    "err": "",
-    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: YgA3ADAAYwBiADMAZgA5ADUANgBjADAA\",\"requestID\":\"9eb38e15\"},\"status\":200,\"message\":null}",
-    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:57:20 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
-   },
-   "addr": "0xa4FCd72c3A133464C26bEe299a5d2764c14e3916",
-   "requestID": "9eb38e15",
-   "variant": "v1",
-   "posts": [
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.414748|22|108.131.236.171",
-     "err": "",
-     "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:57:22 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "ev_dot"
-    }
-   ]
+   "name": "ecr_v2",
+   "method": "GET",
+   "url": "https://106934875688.dkr.ecr.eu-west-1.amazonaws.com/v2/",
+   "meta": "401|0.324592|15|63.33.82.70",
+   "err": "",
+   "body": "Not Authorized\n",
+   "hdr": "HTTP/1.1 401 Unauthorized\r\nDocker-Distribution-Api-Version: registry/2.0\r\nWww-Authenticate: Basic realm=\"https://106934875688.dkr.ecr.eu-west-1.amazonaws.com/\",service=\"ecr.amazonaws.com\"\r\nDate: Fri, 25 Dec 2026 05:01:33 GMT\r\nContent-Length: 15\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n"
+  },
+  {
+   "name": "ecr_swapuz_tags",
+   "method": "GET",
+   "url": "https://106934875688.dkr.ecr.eu-west-1.amazonaws.com/v2/swapuz/tags/list",
+   "meta": "401|0.297763|15|63.33.82.70",
+   "err": "",
+   "body": "Not Authorized\n",
+   "hdr": "HTTP/1.1 401 Unauthorized\r\nDocker-Distribution-Api-Version: registry/2.0\r\nWww-Authenticate: Basic realm=\"https://106934875688.dkr.ecr.eu-west-1.amazonaws.com/\",service=\"ecr.amazonaws.com\"\r\nDate: Fri, 25 Dec 2026 05:01:33 GMT\r\nContent-Length: 15\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n"
+  },
+  {
+   "name": "ecr_api_swapuz_tags",
+   "method": "GET",
+   "url": "https://106934875688.dkr.ecr.eu-west-1.amazonaws.com/v2/api_swapuz/tags/list",
+   "meta": "401|0.311597|15|63.33.82.70",
+   "err": "",
+   "body": "Not Authorized\n",
+   "hdr": "HTTP/1.1 401 Unauthorized\r\nDocker-Distribution-Api-Version: registry/2.0\r\nWww-Authenticate: Basic realm=\"https://106934875688.dkr.ecr.eu-west-1.amazonaws.com/\",service=\"ecr.amazonaws.com\"\r\nDate: Fri, 25 Dec 2026 05:01:34 GMT\r\nContent-Length: 15\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n"
+  },
+  {
+   "name": "oidc_hash_discovery",
+   "method": "GET",
+   "url": "https://oidc.eks.eu-west-1.amazonaws.com/id/2450ba8271f1b76503f30a35b6e70fbc/.well-known/openid-configuration",
+   "meta": "404|0.347577|72|18.202.157.172",
+   "err": "",
+   "body": "{\"id\": \"2450ba8271f1b76503f30a35b6e70fbc\",\"message\": \"ID is not found\"}\n",
+   "hdr": "HTTP/2 404 \r\nx-amzn-requestid: 8078175b-f171-4a1e-a9b7-7657b2c06b0e\r\nx-amz-apigw-id: I7PLUEQ5DoEELQg=\r\nx-amzn-trace-id: Root=1-6b2df8ae-5587bcd58509e61cc407fd67\r\ncontent-type: application/json\r\ncontent-length: 72\r\ndate: Fri, 25 Dec 2026 05:01:33 GMT\r\n\r\n"
+  },
+  {
+   "name": "oidc_root_discovery",
+   "method": "GET",
+   "url": "https://oidc.eks.eu-west-1.amazonaws.com/.well-known/openid-configuration",
+   "meta": "403|0.398836|42|18.202.157.172",
+   "err": "",
+   "body": "{\"message\":\"Missing Authentication Token\"}",
+   "hdr": "HTTP/2 403 \r\nx-amzn-requestid: 3c63ff2a-5ba1-485e-8710-05a0a6dd8ad9\r\nx-amzn-errortype: MissingAuthenticationTokenException\r\nx-amz-apigw-id: I7PLYGiJjoEEDdw=\r\ncontent-type: application/json\r\ncontent-length: 42\r\ndate: Fri, 25 Dec 2026 05:01:34 GMT\r\n\r\n"
+  },
+  {
+   "name": "apigw_swapuz_guess",
+   "method": "GET",
+   "url": "https://swapuz.execute-api.eu-west-1.amazonaws.com/",
+   "meta": "000|0.015356|0|",
+   "err": "curl: (6) Could not resolve host: swapuz.execute-api.eu-west-1.amazonaws.com",
+   "body": "",
+   "hdr": ""
+  },
+  {
+   "name": "k8s_verbose_runner",
+   "method": "GET",
+   "url": "https://2450ba8271f1b76503f30a35b6e70fbc.gr7.eu-west-1.eks.amazonaws.com/healthz?verbose",
+   "meta": "200|0.355430|1660|52.211.205.71",
+   "err": "",
+   "body": "[+]ping ok\n[+]log ok\n[+]etcd ok\n[+]kms-providers ok\n[+]poststarthook/start-apiserver-admission-initializer ok\n[+]poststarthook/generic-apiserver-start-informers ok\n[+]poststarthook/priority-and-fairness-config-consumer ok\n[+]poststarthook/priority-and-fairness-filter ok\n[+]poststarthook/storage-object-count-tracker-hook ok\n[+]poststarthook/start-apiextensions-informers ok\n[+]poststarthook/start-apiextensions-controllers ok\n[+]poststarthook/crd-informer-synced ok\n[+]poststarthook/start-system-namespaces-controller ok\n[+]poststarthook/start-cluster-authentication-info-controller ok\n[+]poststarthook/start-kube-apiserver-identity-lease-controller ok\n[+]poststarthook/start-kube-apiserver-identity-lease-garbage-collector ok\n[+]poststarthook/start-legacy-token-tracking-controller ok\n[+]poststarthook/start-service-ip-repair-controllers ok\n[+]poststarthook/rbac/bootstrap-roles ok\n[+]poststarthook/scheduling/bootstrap-system-priority-classes ok\n[+]poststarthook/priority-and-fairness-config-producer ok\n[+]poststarthook/bootstrap-controller ok\n[+]poststarthook/start-kubernetes-service-cidr-controller ok\n[+]poststarthook/aggregator-reload-proxy-client-cert ok\n[+]poststarthook/start-kube-aggregator-informers ok\n[+]poststarthook/apiservice-status-local-available-controller ok\n[+]poststarthook/apiservice-status-remote-available-controller ok\n[+]poststarthook/apiservice-registration-controller ok\n[+]poststarthook/apiservice-discovery-controller ok\n[+]poststarthook/kube-apiserver-autoregistration ok\n[+]autoregister-completion ok\n[+]poststarthook/apiservice-openapi-controller ok\n[+]poststarthook/apiservice-openapiv3-controller ok\nhealthz check passed\n",
+   "hdr": "HTTP/2 200 \r\naudit-id: 4cbdea5d-bb23-41a1-b9e4-2b82d08c87fd\r\ncache-control: no-cache, private\r\ncontent-type: text/plain; charset=utf-8\r\nx-content-type-options: nosniff\r\nx-kubernetes-pf-flowschema-uid: 52cb783b-4b85-4b37-896d-b28ee26f2791\r\nx-kubernetes-pf-prioritylevel-uid: 5ac02438-26da-4fb4-b16d-91efe1793341\r\ncontent-length: 1660\r\ndate: Fri, 25 Dec 2026 05:01:35 GMT\r\n\r\n"
+  },
+  {
+   "name": "k8s_basic_auth",
+   "method": "GET",
+   "url": "https://2450ba8271f1b76503f30a35b6e70fbc.gr7.eu-west-1.eks.amazonaws.com/api",
+   "meta": "401|0.343282|157|52.211.205.71",
+   "err": "",
+   "body": "{\n  \"kind\": \"Status\",\n  \"apiVersion\": \"v1\",\n  \"metadata\": {},\n  \"status\": \"Failure\",\n  \"message\": \"Unauthorized\",\n  \"reason\": \"Unauthorized\",\n  \"code\": 401\n}",
+   "hdr": "HTTP/2 401 \r\naudit-id: 86cb3c7c-783c-42a4-8b8f-0be53f9ed878\r\ncache-control: no-cache, private\r\ncontent-type: application/json\r\ncontent-length: 157\r\ndate: Fri, 25 Dec 2026 05:01:35 GMT\r\n\r\n"
+  },
+  {
+   "name": "s3_deploy_list",
+   "method": "GET",
+   "url": "https://s3.eu-west-1.amazonaws.com/swapuz-deploy?list-type=2",
+   "meta": "403|0.358188|263|3.5.64.78",
+   "err": "",
+   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>10ZTRFTH42DQDKH2</RequestId><HostId>BsEfrMR64VtnEOmelLwYbug2LqnEQ74W0RPlF/XoWGyCgy9b+yltlLcktVM+qj7pi6mZJ9bSyDnBGxI7AWUem20Jy130Z9nB</HostId></Error>",
+   "hdr": "HTTP/1.1 403 Forbidden\r\nx-amz-bucket-region: eu-west-1\r\nServer: AmazonS3\r\nx-amz-request-id: 10ZTRFTH42DQDKH2\r\nx-amz-id-2: BsEfrMR64VtnEOmelLwYbug2LqnEQ74W0RPlF/XoWGyCgy9b+yltlLcktVM+qj7pi6mZJ9bSyDnBGxI7AWUem20Jy130Z9nB\r\nContent-Type: application/xml\r\nTransfer-Encoding: chunked\r\nDate: Fri, 25 Dec 2026 05:01:34 GMT\r\n\r\n"
   }
  ]
 }
