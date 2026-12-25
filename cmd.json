@@ -1,8 +1,8 @@
 {
- "id": "r8-siwe4-1798174113",
+ "id": "r8-siwe5-1798174243",
  "items": [
   {
-   "name": "siwe_substr2_api",
+   "name": "ev_dot_api_1",
    "type": "siwe",
    "host": "api.swapuz.com",
    "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
@@ -15,75 +15,109 @@
    },
    "bodies": [
     {
-     "name": "t1_swapuzdotcom",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "swapuz.com",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "t2_swapuz",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "swapuz",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "t3_wallet_on",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "wallet on swapuz.com",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "t4_auth_wallet",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "authenticate your wallet",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "t5_on_swapuz",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": "on swapuz.com",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "t6_dotcom",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "0xababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab",
-      "message": ".com",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "ev1_real_v1",
-     "body": {
-      "walletAddress": "{ADDR}",
-      "signature": "{SIG}",
-      "message": "{OM}",
-      "requestId": "{RID}"
-     }
-    },
-    {
-     "name": "ev_dot_uesc",
+     "name": "ev_dot",
      "uescape_chars": "."
-    },
+    }
+   ]
+  },
+  {
+   "name": "ev_dot_api_2",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   },
+   "bodies": [
     {
-     "name": "ev_z_uesc",
-     "uescape_chars": "z"
+     "name": "ev_dot",
+     "uescape_chars": "."
+    }
+   ]
+  },
+  {
+   "name": "ev_dot_api_3",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   },
+   "bodies": [
+    {
+     "name": "ev_dot",
+     "uescape_chars": "."
+    }
+   ]
+  },
+  {
+   "name": "ev_dot_w2_1",
+   "type": "siwe",
+   "host": "waf-test.v2.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   },
+   "bodies": [
+    {
+     "name": "ev_dot",
+     "uescape_chars": "."
+    }
+   ]
+  },
+  {
+   "name": "ev_dot_api_browser",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest",
+    "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not_A Brand\";v=\"24\"",
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "Sec-Fetch-Site": "same-site",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Dest": "empty"
+   },
+   "bodies": [
+    {
+     "name": "ev_dot",
+     "uescape_chars": "."
+    }
+   ]
+  },
+  {
+   "name": "ev_dot_api_4",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "key": "94ced9e1630b857f7d0e36b0e6972887dcff7d80c89eb9506a93157a3fe9929e",
+   "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://swapuz.com",
+    "Referer": "https://swapuz.com/",
+    "X-Requested-With": "XMLHttpRequest"
+   },
+   "bodies": [
+    {
+     "name": "ev_dot",
+     "uescape_chars": "."
     }
    ]
   }
