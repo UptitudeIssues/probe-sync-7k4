@@ -1,116 +1,111 @@
 {
- "id": "r8-siwe4-1798174113",
- "ts": "2026-12-25T04:48:56Z",
- "egress_ip": "172.132.72.104",
+ "id": "r8-siwe5-1798174243",
+ "ts": "2026-12-25T04:51:09Z",
+ "egress_ip": "128.24.161.38",
  "results": [
   {
-   "name": "siwe_substr2_api",
+   "name": "ev_dot_api_1",
    "type": "siwe",
    "host": "api.swapuz.com",
    "presync": {
-    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=789069",
+    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=488868",
     "method": "GET",
-    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=789069",
-    "meta": "200|0.425702|296|108.131.236.171",
+    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=488868",
+    "meta": "200|0.416689|296|54.155.156.150",
     "err": "",
-    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: ZQA0ADkAYwA1ADcAMABlADEAMQAzADAA\",\"requestID\":\"0b80aa7e\"},\"status\":200,\"message\":null}",
-    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:48:52 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
+    "body": "{\"result\":{\"originalMessage\":\"Sign this one-time message to authenticate your wallet on swapuz.com. This signature ensures\\r\\nsecure verification of your identity without any fees.\\r\\n,Security signature hash: OQAxAGUAMgA3AGMAMQA3ADQAMgBiADAA\",\"requestID\":\"12df193a\"},\"status\":200,\"message\":null}",
+    "hdr": "HTTP/2 200 \r\ndate: Fri, 25 Dec 2026 04:51:06 GMT\r\ncontent-type: application/json; charset=utf-8\r\nserver: nginx\r\nvary: Accept-Encoding\r\naccess-control-allow-origin: https://swapuz.com\r\nvary: Origin\r\n\r\n"
    },
    "addr": "0xa4FCd72c3A133464C26bEe299a5d2764c14e3916",
-   "requestID": "0b80aa7e",
+   "requestID": "12df193a",
    "variant": "v1",
    "posts": [
     {
      "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
      "method": "POST",
      "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.401193|520|54.155.156.150",
-     "err": "",
-     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:48:53 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
-     "label": "t1_swapuzdotcom"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.389582|22|54.155.156.150",
+     "meta": "403|0.400449|22|108.131.236.171",
      "err": "",
      "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:48:53 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "t2_swapuz"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.374870|520|108.131.236.171",
-     "err": "",
-     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:48:54 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
-     "label": "t3_wallet_on"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.381055|22|108.131.236.171",
-     "err": "",
-     "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:48:54 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "t4_auth_wallet"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.398165|520|108.131.236.171",
-     "err": "",
-     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:48:55 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
-     "label": "t5_on_swapuz"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.363059|22|54.155.156.150",
-     "err": "",
-     "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:48:55 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "t6_dotcom"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.400679|520|108.131.236.171",
-     "err": "",
-     "body": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n",
-     "hdr": "HTTP/2 403 \r\nserver: awselb/2.0\r\ndate: Fri, 25 Dec 2026 04:48:55 GMT\r\ncontent-type: text/html\r\ncontent-length: 520\r\n\r\n",
-     "label": "ev1_real_v1"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.403454|22|108.131.236.171",
-     "err": "",
-     "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:48:56 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "ev_dot_uesc"
-    },
-    {
-     "name": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "method": "POST",
-     "url": "https://api.swapuz.com/api/ClientAuth/Web3Registration",
-     "meta": "403|0.381194|22|54.155.156.150",
-     "err": "",
-     "body": "{\"error\":\"forbidden\"}\n",
-     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:48:56 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
-     "label": "ev_z_uesc"
+     "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:07 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n",
+     "label": "ev_dot"
     }
    ]
+  },
+  {
+   "name": "ev_dot_api_2",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "presync": {
+    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=421737",
+    "method": "GET",
+    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=421737",
+    "meta": "403|0.373091|22|52.213.174.143",
+    "err": "",
+    "body": "{\"error\":\"forbidden\"}\n",
+    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:07 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   },
+   "error": "no originalMessage"
+  },
+  {
+   "name": "ev_dot_api_3",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "presync": {
+    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=809349",
+    "method": "GET",
+    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=809349",
+    "meta": "403|0.384514|22|52.213.174.143",
+    "err": "",
+    "body": "{\"error\":\"forbidden\"}\n",
+    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:08 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   },
+   "error": "no originalMessage"
+  },
+  {
+   "name": "ev_dot_w2_1",
+   "type": "siwe",
+   "host": "waf-test.v2.swapuz.com",
+   "presync": {
+    "name": "https://waf-test.v2.swapuz.com/api/ClientAuth/GetClientPresync?nc=929045",
+    "method": "GET",
+    "url": "https://waf-test.v2.swapuz.com/api/ClientAuth/GetClientPresync?nc=929045",
+    "meta": "403|0.418005|22|108.131.236.171",
+    "err": "",
+    "body": "{\"error\":\"forbidden\"}\n",
+    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:08 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   },
+   "error": "no originalMessage"
+  },
+  {
+   "name": "ev_dot_api_browser",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "presync": {
+    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=858084",
+    "method": "GET",
+    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=858084",
+    "meta": "403|0.417536|22|52.213.174.143",
+    "err": "",
+    "body": "{\"error\":\"forbidden\"}\n",
+    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:09 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   },
+   "error": "no originalMessage"
+  },
+  {
+   "name": "ev_dot_api_4",
+   "type": "siwe",
+   "host": "api.swapuz.com",
+   "presync": {
+    "name": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=464616",
+    "method": "GET",
+    "url": "https://api.swapuz.com/api/ClientAuth/GetClientPresync?nc=464616",
+    "meta": "403|0.326282|22|108.131.236.171",
+    "err": "",
+    "body": "{\"error\":\"forbidden\"}\n",
+    "hdr": "HTTP/2 403 \r\ndate: Fri, 25 Dec 2026 04:51:09 GMT\r\ncontent-type: application/json\r\nserver: nginx\r\n\r\n"
+   },
+   "error": "no originalMessage"
   }
  ]
 }
